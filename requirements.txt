@@ -1,0 +1,5 @@
+ccxt
+mplfinance
+pandas
+matplotlib
+inference-sdk
