@@ -2,7 +2,12 @@ services:
   - type: web
     name: crypto-pattern-ai
     env: python
-    plan: free
+    branch: main
     buildCommand: pip install -r requirements.txt
     startCommand: python main.py
+    runtime: python3.12  # ← これで強制3.12になる！
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+    plan: free
     autoDeploy: true
